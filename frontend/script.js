@@ -1,6 +1,34 @@
-document.getElementById("admissionForm").addEventListener("submit", async function (e) {
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+});
+
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (target) {
+            event.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    });
+});
+
+document.getElementById("admissionForm").addEventListener("submit", async function (e) {
     e.preventDefault();
+
+    const submitButton = this.querySelector("button");
+    submitButton.disabled = true;
+    submitButton.textContent = "Submitting...";
 
     const data = {
         student_name: document.getElementById("student_name").value,
@@ -15,26 +43,25 @@ document.getElementById("admissionForm").addEventListener("submit", async functi
     };
 
     try {
-
         const response = await fetch("http://localhost:5001/admission", {
             method: "POST",
-
             headers: {
                 "Content-Type": "application/json"
             },
-
             body: JSON.stringify(data)
         });
 
         const result = await response.json();
-
         alert(result.message);
 
+        if (response.ok) {
+            this.reset();
+        }
     } catch (error) {
-
         console.error("Error:", error);
         alert("Unable to connect to the server.");
-
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit Application";
     }
-
 });

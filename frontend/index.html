@@ -1,53 +1,240 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>School Admission</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hemanth Institutes - academic excellence, character, and community.">
+    <title>Hemanth Institutes | Inspire. Learn. Grow.</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <span>Admissions open for 2026-27</span>
+            <div class="topbar-links">
+                <a href="tel:+919876543210">+91 98765 43210</a>
+                <a href="mailto:admissions@hemanthinstitutes.edu">admissions@hemanthinstitutes.edu</a>
+            </div>
+        </div>
+    </header>
 
-    <div class="container">
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Hemanth Institutes home">
+            <img src="assets/logo-school.svg" alt="">
+            <span>
+                <strong>Hemanth</strong>
+                <small>Institutes</small>
+            </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#campus">Campus Life</a>
+            <a href="#contact">Contact</a>
+            <a class="nav-cta" href="#admission">Apply Now</a>
+        </div>
+    </nav>
 
-        <h1>School Admission Form</h1>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Welcome to Hemanth Institutes</p>
+                <h1>Where curious minds<br><span>shape bright futures.</span></h1>
+                <p class="hero-copy">A caring learning community where every student discovers their strengths, builds confidence, and prepares for a changing world.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#admission">Start Admission</a>
+                    <a class="button button-secondary" href="#about">Explore Our School</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Illustration of students learning together">
+                <div class="hero-ring ring-one"></div>
+                <div class="hero-ring ring-two"></div>
+                <div class="student-card student-card-one">
+                    <span class="student-icon">A+</span>
+                    <div><strong>Academic Excellence</strong><small>Enriching every learner</small></div>
+                </div>
+                <div class="school-illustration">
+                    <div class="illustration-sun"></div>
+                    <div class="illustration-building">
+                        <div class="illustration-roof"></div>
+                        <div class="illustration-windows">
+                            <i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                        <div class="illustration-door"></div>
+                    </div>
+                </div>
+                <div class="student-card student-card-two">
+                    <span class="student-icon heart-icon">♥</span>
+                    <div><strong>Happy Community</strong><small>Students feel at home</small></div>
+                </div>
+            </div>
+        </section>
 
-        <form id="admissionForm">
+        <section class="stats" aria-label="School achievements">
+            <div><strong>25+</strong><span>Years of Excellence</span></div>
+            <div><strong>1,200+</strong><span>Happy Students</span></div>
+            <div><strong>80+</strong><span>Expert Educators</span></div>
+            <div><strong>18</strong><span>Student Clubs</span></div>
+        </section>
 
-            <input type="text" placeholder="Student Name" id="student_name" required>
+        <section class="section about" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">About Hemanth Institutes</p>
+                <h2>Education that nurtures the whole child</h2>
+            </div>
+            <div class="about-grid">
+                <article class="feature-card featured">
+                    <img src="assets/logo-academics.svg" alt="">
+                    <h3>Inspired Learning</h3>
+                    <p>A future-ready curriculum built around inquiry, creativity, and strong foundations.</p>
+                </article>
+                <article class="feature-card">
+                    <img src="assets/logo-community.svg" alt="">
+                    <h3>Strong Community</h3>
+                    <p>Students, families, and teachers work together in a safe and inclusive campus.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-symbol">✦</span>
+                    <h3>Individual Growth</h3>
+                    <p>Personal attention helps every learner discover confidence and reach their potential.</p>
+                </article>
+            </div>
+        </section>
 
-            <input type="text" placeholder="Father Name" id="father_name" required>
+        <section class="section academics" id="academics">
+            <div class="section-heading">
+                <p class="eyebrow">Academic Programs</p>
+                <h2>Learning for every stage</h2>
+            </div>
+            <div class="program-grid">
+                <article>
+                    <span class="program-number">01</span>
+                    <h3>Primary School</h3>
+                    <p>Playful, hands-on learning that builds literacy, numeracy, curiosity, and confidence.</p>
+                    <span class="program-age">Grades 1-5</span>
+                </article>
+                <article>
+                    <span class="program-number">02</span>
+                    <h3>Middle School</h3>
+                    <p>Deep subject exploration supported by projects, collaboration, and guided mentorship.</p>
+                    <span class="program-age">Grades 6-8</span>
+                </article>
+                <article>
+                    <span class="program-number">03</span>
+                    <h3>Senior School</h3>
+                    <p>Rigorous academics, career guidance, and leadership preparation for future success.</p>
+                    <span class="program-age">Grades 9-12</span>
+                </article>
+            </div>
+        </section>
 
-            <input type="text" placeholder="Mother Name" id="mother_name" required>
+        <section class="section campus" id="campus">
+            <div class="campus-copy">
+                <p class="eyebrow">Campus Life</p>
+                <h2>Learning beyond the classroom</h2>
+                <p>At Hemanth Institutes, campus life helps every student build confidence, teamwork, creativity, and leadership through meaningful experiences.</p>
+                <div class="campus-features">
+                    <div>
+                        <span class="campus-feature-icon">⌁</span>
+                        <p><strong>Innovation & Technology</strong><small>Robotics, coding, science labs, and maker activities</small></p>
+                    </div>
+                    <div>
+                        <span class="campus-feature-icon">♪</span>
+                        <p><strong>Arts & Culture</strong><small>Music, dance, theatre, art, and cultural celebrations</small></p>
+                    </div>
+                    <div>
+                        <span class="campus-feature-icon">★</span>
+                        <p><strong>Sports & Wellness</strong><small>Professional coaching, fitness, yoga, and team sports</small></p>
+                    </div>
+                    <div>
+                        <span class="campus-feature-icon">◎</span>
+                        <p><strong>Clubs & Leadership</strong><small>Debate, environment, entrepreneurship, and student council</small></p>
+                    </div>
+                </div>
+            </div>
+            <div class="campus-board">
+                <article class="campus-card lab">
+                    <span>01 / Innovation</span>
+                    <strong>Future-ready<br>Learning Lab</strong>
+                    <small>AI, robotics & discovery</small>
+                </article>
+                <article class="campus-card arts">
+                    <span>02 / Creativity</span>
+                    <strong>Arts &<br>Performance</strong>
+                    <small>Express, create & inspire</small>
+                </article>
+                <article class="campus-card sports">
+                    <span>03 / Wellbeing</span>
+                    <strong>Sports &<br>Wellness</strong>
+                    <small>Play, train & excel</small>
+                </article>
+            </div>
+        </section>
 
-            <input type="date" id="dob" required>
+        <section class="admission-section" id="admission">
+            <div class="admission-info">
+                <p class="eyebrow">Admissions 2026-27</p>
+                <h2>Begin your child's Hemanth journey</h2>
+                <p>Complete the enquiry form and our admissions team will contact you with the next steps.</p>
+                <div class="contact-list">
+                    <span>Call <strong>+91 98765 43210</strong></span>
+                    <span>Visit <strong>Mon-Sat, 9:00 AM-4:00 PM</strong></span>
+                </div>
+            </div>
+            <form class="admission-form" id="admissionForm">
+                <h3>Admission Enquiry</h3>
+                <div class="form-grid">
+                    <input type="text" placeholder="Student Name" id="student_name" required>
+                    <input type="text" placeholder="Father Name" id="father_name" required>
+                    <input type="text" placeholder="Mother Name" id="mother_name" required>
+                    <input type="date" id="dob" required aria-label="Date of birth">
+                    <select id="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                    <input type="text" placeholder="Class Applying For" id="class_name">
+                    <input type="tel" placeholder="Phone Number" id="phone">
+                    <input type="email" placeholder="Email Address" id="email">
+                    <textarea id="address" placeholder="Residential Address"></textarea>
+                </div>
+                <button type="submit">Submit Application</button>
+            </form>
+        </section>
+    </main>
 
-            <select id="gender">
-                <option value="">Select Gender</option>
-                <option value="Male">Male</option>
-                <option value="Female">Female</option>
-            </select>
-
-            <input type="text" placeholder="Class" id="class_name">
-
-            <input type="text" placeholder="Phone" id="phone">
-
-            <input type="email" placeholder="Email" id="email">
-
-            <textarea id="address" placeholder="Address"></textarea>
-
-            <button type="submit">
-                Submit
-            </button>
-
-        </form>
-
-    </div>
+    <footer id="contact">
+        <div class="footer-brand">
+            <a class="brand" href="#home">
+                <img src="assets/logo-school.svg" alt="">
+                <span><strong>Hemanth</strong><small>Institutes</small></span>
+            </a>
+            <p>Inspiring learners to think deeply, act kindly, and lead confidently.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#about">About Us</a>
+            <a href="#academics">Academics</a>
+            <a href="#campus">Campus Life</a>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>12 Greenway Avenue<br>Knowledge District</p>
+            <p>+91 98765 43210</p>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Hemanth Institutes</span>
+            <span>Admissions &bull; Privacy &bull; Sitemap</span>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
-
 </body>
 
 </html>
