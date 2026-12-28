@@ -18,7 +18,10 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
         const target = document.querySelector(link.getAttribute("href"));
         if (target) {
             event.preventDefault();
-            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            target.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
         }
     });
 });
@@ -43,23 +46,26 @@ document.getElementById("admissionForm").addEventListener("submit", async functi
     };
 
     try {
-        const response = await fetch("http://localhost:5001/admission", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(data)
-        });
+        const response = await fetch(
+            "https://basic-school-admission-from.onrender.com/admission",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(data)
+            }
+        );
 
         const result = await response.json();
-        alert(result.message);
+        alert(result.message || "Request completed");
 
         if (response.ok) {
             this.reset();
         }
     } catch (error) {
         console.error("Error:", error);
-        alert("Unable to connect to the server.");
+        alert("Unable to connect to the server. Check backend and CORS settings.");
     } finally {
         submitButton.disabled = false;
         submitButton.textContent = "Submit Application";
