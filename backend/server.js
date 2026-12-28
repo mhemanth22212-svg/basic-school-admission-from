@@ -3,6 +3,9 @@ const cors = require('cors');
 const db = require('./db');
 
 const app = express();
+app.get("/", (req, res) => {
+    res.send("School Admission Backend is Running Successfully!");
+});
 
 app.use(cors());
 app.use(express.json());
