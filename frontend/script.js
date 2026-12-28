@@ -43,7 +43,7 @@ document.getElementById("admissionForm").addEventListener("submit", async functi
     };
 
     try {
-        const response = await fetch("http://localhost:5001/admission", {
+        const response = await fetch("https://basic-school-admission-from.onrender.com/admission", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
